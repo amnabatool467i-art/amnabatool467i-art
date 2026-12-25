@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Amna Batool 👋
 
-<!--
-**amnabatool467i-art/amnabatool467i-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about web development and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning and improving my Full Stack Development skills.
+- 💻 Interested in Python, Django and Web Development.
+- 🚀 Built a Job Portal using Django.
+- 🤝 Open to learning opportunities and collaboration.
+
+### 🛠️ Skills & Technologies
+- Python
+- Django
+- HTML5
+- CSS3
+- JavaScript
+- SQLite
+- Git & GitHub
+
+### 📌 Featured Project
+
+**[Job Portal](https://github.com/amnabatool467i-art/Job_Portal)**
+
+A Django-based platform for job and internship searching and applications.
+
